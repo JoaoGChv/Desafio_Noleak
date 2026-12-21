@@ -1,0 +1,67 @@
+{
+  "schema": "fosso.trucks.v1",
+  "events": [
+    {
+      "id": "CARRETA 01",
+      "start_s": 0.0,
+      "end_s": 212.24,
+      "still_present_at_end": false,
+      "confidence": 0.906,
+      "visual_signature": "cabine clara; carroceria escura (azul=0.008, claro=0.233, escuro=0.479)"
+    },
+    {
+      "id": "CARRETA 02",
+      "start_s": 383.73,
+      "end_s": 1200.03,
+      "still_present_at_end": true,
+      "confidence": 1.0,
+      "visual_signature": "cabine clara; carroceria azul (azul=0.026, claro=0.301, escuro=0.345)"
+    }
+  ],
+  "meta": {
+    "duration_s": 1200.033,
+    "sample_fps": 2.0,
+    "samples": 2401,
+    "diff_thresh": 30,
+    "empty_cluster_frac": 0.161,
+    "thresholds": {
+      "c_lo": 0.0717,
+      "c_hi": 0.319,
+      "lo": 0.1582,
+      "hi": 0.2324
+    },
+    "eventos": [
+      {
+        "id": "CARRETA 01",
+        "novo_id": true,
+        "match_distance": null,
+        "score_median": 0.289,
+        "assinatura": {
+          "blue_excess": 0.008,
+          "blue": 0.0302,
+          "red": 0.0013,
+          "white": 0.233,
+          "dark": 0.4793,
+          "yellow": 0.0
+        },
+        "quadros_assinatura": 9
+      },
+      {
+        "id": "CARRETA 02",
+        "novo_id": true,
+        "match_distance": 0.023,
+        "score_median": 0.334,
+        "assinatura": {
+          "blue_excess": 0.0257,
+          "blue": 0.041,
+          "red": 0.0023,
+          "white": 0.301,
+          "dark": 0.3452,
+          "yellow": 0.0001
+        },
+        "quadros_assinatura": 9
+      }
+    ],
+    "reid_threshold": 0.01
+  }
+}

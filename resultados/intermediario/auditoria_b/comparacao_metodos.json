@@ -1,0 +1,23 @@
+{
+  "n_amostras": 1200,
+  "cobertura": {
+    "min_pct": 53.04587637401525,
+    "max_pct": 62.400733850322716,
+    "mean_pct": 59.53362508343081,
+    "p50_pct": 59.93399633233487,
+    "n_samples": 1200
+  },
+  "altura": {
+    "min_pct": 79.76327522094672,
+    "max_pct": 86.54351447634696,
+    "mean_pct": 85.02242375325484,
+    "p50_pct": 85.56589723656032,
+    "n_samples": 1200
+  },
+  "altura_menos_cobertura": {
+    "mean_pp": 25.49,
+    "min_pp": 23.32,
+    "max_pp": 28.79
+  },
+  "correlacao_pearson": 0.893
+}

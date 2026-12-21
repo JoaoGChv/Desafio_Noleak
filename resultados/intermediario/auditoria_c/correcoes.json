@@ -1,0 +1,5 @@
+{
+  "correcoes": [],
+  "observacao": "Nenhuma correção manual aplicada: todos os eventos de conchadas.json vêm do detector automático (analyze_conchadas) sobre o vídeo bruto.",
+  "pipeline": "PYTHONPATH=src .venv/bin/python -c \"from fosso.rois import load_rois; from fosso.conchadas import analyze_conchadas; ...\""
+}

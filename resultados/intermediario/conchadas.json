@@ -1,0 +1,155 @@
+{
+  "schema": "fosso.conchadas.v1",
+  "events": [
+    {
+      "t": 0.1,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 01",
+      "confidence": 0.49
+    },
+    {
+      "t": 30.6,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 01",
+      "confidence": 0.95
+    },
+    {
+      "t": 52.9,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 01",
+      "confidence": 0.87
+    },
+    {
+      "t": 89.1,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 01",
+      "confidence": 0.95
+    },
+    {
+      "t": 129.09,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 01",
+      "confidence": 0.95
+    },
+    {
+      "t": 170.49,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 01",
+      "confidence": 0.95
+    },
+    {
+      "t": 408.08,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 435.68,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 545.67,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 591.97,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 623.37,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 663.96,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 685.26,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 711.96,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 740.46,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 770.56,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 802.46,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 829.85,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 859.65,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 901.75,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 951.95,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 991.14,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    },
+    {
+      "t": 1026.64,
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "confidence": 0.95
+    }
+  ],
+  "counters": [
+    {
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 01",
+      "count": 6
+    },
+    {
+      "excavator_id": "ESCAVADEIRA 01",
+      "truck_id": "CARRETA 02",
+      "count": 17
+    }
+  ]
+}
