@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Materiais de entrada do desafio (contêm chave/instruções; não versionar)
+Desafio UFG 12-2026/
+
+# Configuração local de agentes (não faz parte do projeto entregue)
+.opencode/
+
+# Vídeos renderizados (~217–235 MiB cada; regeneráveis por `fosso.cli render`)
+resultados/videos/

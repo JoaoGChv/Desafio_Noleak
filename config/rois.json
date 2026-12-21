@@ -1,0 +1,24 @@
+{
+  "video": {"width": 1280, "height": 720, "fps": 10.0, "arquivo": "Desafio UFG 12-2026/desafio_fosso.mp4"},
+  "poligonos": {
+    "corredor": [
+      [188, 348], [332, 352], [408, 412], [446, 505], [456, 612],
+      [300, 630], [162, 586], [150, 515], [164, 435], [178, 385]
+    ],
+    "fosso": [
+      [405, 384], [480, 358], [600, 352], [680, 368], [770, 400],
+      [860, 442], [920, 488], [922, 560], [845, 622], [770, 660],
+      [560, 655], [470, 602], [420, 510], [400, 448]
+    ],
+    "carregamento": [
+      [180, 432], [272, 384], [236, 300], [330, 266], [424, 288],
+      [436, 400], [452, 512], [418, 598], [282, 612], [166, 578], [168, 490]
+    ]
+  },
+  "extras": {
+    "descricao": "ROIs em pixels do frame 1280x720 do vídeo bruto (câmera fixa). corredor = faixa à esquerda onde as carretas param; fosso = material + parede interna visível do fosso; carregamento = escavadeira Volvo amarela + carroceria da carreta no corredor.",
+    "zona_coleta": [[412, 420], [520, 382], [628, 412], [650, 520], [500, 540], [414, 474]],
+    "zona_despejo": [[186, 438], [284, 436], [286, 520], [190, 528]],
+    "zona_cabine": [[320, 292], [426, 300], [430, 360], [330, 356]]
+  }
+}
